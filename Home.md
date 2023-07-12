@@ -5,4 +5,4 @@ In addition, we include the guide for those who wish to use the services.
 
 Find the topic below.
 
-1. [Join AIT Brainlab Service](join-brainlab-service)
+1. [Join AIT Brainlab Service](1.-join-brainlab-service)
