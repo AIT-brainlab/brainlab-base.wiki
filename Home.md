@@ -1,1 +1,8 @@
 Welcome to the docker-jupyterhub wiki!
+
+In this wiki, we conclude all the information about the implmentation of JupyterHub service in AIT Brainlab. 
+In addition, we include the guide for those who wish to use the services.
+
+Find the topic below.
+
+1. [Join AIT Brainlab Service](join-brainlab-service.md)
