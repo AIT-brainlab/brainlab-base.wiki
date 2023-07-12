@@ -4,22 +4,6 @@ Our current implementation (as of this commit) uses `Jupyterhub` with `dockerspa
 
 This document is for those who want to use the system (user). Please read [README_admin.md](README_admin.md) if you want to replicate this work (admin).
 
-- [Topology](#topology)
-- [Eligibility](#eligibility)
-- [Get a credential](#get-a-credential)
-- [The first thing to do once the credential is received](#the-first-thing-to-do-once-the-credential-is-received)
-- [Accessing Jupyterhub](#accessing-jupyterhub)
-- [SSH to servers](#ssh-to-servers)
-  - [Bob's case (intranet)](#bobs-case-intranet)
-  - [Alice's case (Internet)](#alices-case-internet)
-- [SSH to containers](#ssh-to-containers)
-- [Passwordless SSH to Servers/Containers](#passwordless-ssh-to-serverscontainers)
-  - [1. Create a public/private key](#1-create-a-publicprivate-key)
-  - [2. Give the public key to the server](#2-give-the-public-key-to-the-server)
-  - [3. SSH to the server with the private key authentication option](#3-ssh-to-the-server-with-the-private-key-authentication-option)
-  - [4. (optional) Create `config` in `/.ssh` of your machine. So you don't have to remember the long command.](#4-optional-create-config-in-ssh-of-your-machine-so-you-dont-have-to-remember-the-long-command)
-- [Customizing Docker image](#customizing-docker-image)
-
 # Topology
   
 As mentioned above, the current implementation of `Jupyterhub` uses `dockerspawner` to create a container for each user, uses `NAS` to store the user's `home` where `/.ssh` and `/work` are mapped to the container, and uses `LDAP` for authorization and provisioning.
