@@ -33,7 +33,6 @@ This is just one reason why we need to use `MLflow`.
 # How to use MLflow?
 
 For AIT BrainLab, the `MLflow` is deployed at `LA`.
-You can access the `MLflow` via http://la.cs.ait.ac.th. (please note that the link starts with http, not https).
+You can access the `MLflow` via http://la.cs.ait.ac.th. (please note that the link starts with `http`, not `https`).
 
-Now, let's build one example project.
-
+An example `MLflow` can be found [here](https://github.com/AIT-brainlab/docker-jupyterhub/blob/main/examples/mlflow-example.ipynb)
