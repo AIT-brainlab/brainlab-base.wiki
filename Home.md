@@ -5,3 +5,4 @@ Find the topic below.
 
 1. [Join BrainLab Services](1.-Join-BrainLab-ervices)
 2. [Introduction to BrainLab Services](2.-Introduction-to-BrainLab-services)
+3. [BrainLab API](3.-BrainLab-API)
